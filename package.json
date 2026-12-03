@@ -1,0 +1,16 @@
+{
+  "name": "github-actions-labs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  
+"scripts": {
+    "start": "node app.js",
+    "test": "node test.js",
+    "build": "node build.js"
+},
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
