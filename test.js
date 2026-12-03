@@ -7,7 +7,7 @@ function greet(name) {
 
 assert.strictEqual(
     greet("Atharv"),
-    "Hello Atharv, welcome to DevOps!"
+    "Hello Rahul, welcome to DevOps!"
 );
 
 console.log("All tests passed!");
