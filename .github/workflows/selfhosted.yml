@@ -1,0 +1,28 @@
+
+name: Self Hosted Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Check Hostname
+        run: hostname
+
+      - name: Check OS
+        run: uname -a
+
+      - name: Check User
+        run: whoami
+
+      - name: Check Git
+        run: git --version
+
+      - name: Execute Build
+        run: echo "Running on my EC2 runner"
