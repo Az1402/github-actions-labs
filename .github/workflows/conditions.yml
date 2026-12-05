@@ -1,0 +1,37 @@
+
+name: Conditions and Status Checks
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Normal Build
+        run: echo "Build successful"
+
+      - name: Run only on Main
+        if: github.ref == 'refs/heads/main'
+        run: echo "Running on main branch"
+
+      - name: Success Check
+        if: success()
+        run: echo "Previous steps succeeded"
+
+      - name: Failure Check
+        if: failure()
+        run: echo "Previous step failed"
+
+      - name: Always Execute
+        if: always()
+        run: echo "This step always executes"
+
+      - name: Cancelled Check
+        if: cancelled()
+        run: echo "Workflow was cancelled"
