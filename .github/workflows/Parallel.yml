@@ -1,0 +1,43 @@
+
+name: Parallel Jobs
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Started
+        run: echo "Build started"
+
+      - name: Build Processing
+        run: sleep 10
+
+      - name: Build Completed
+        run: echo "Build completed"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testing Started
+        run: echo "Testing started"
+
+      - name: Testing Processing
+        run: sleep 10
+
+      - name: Testing Completed
+        run: echo "Testing completed"
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Security Scan Started
+        run: echo "Security scan started"
+
+      - name: Security Scan Processing
+        run: sleep 10
+
+      - name: Security Scan Completed
+        run: echo "Security scan completed"
